@@ -1,0 +1,4 @@
+config.local.md
+*.png
+draft_*/
+.DS_Store
